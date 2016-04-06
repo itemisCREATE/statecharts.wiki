@@ -2,12 +2,10 @@ YAKINDU SCT release 2.6.0 contains the following extensions and bugfixes:
 
 M24:
 - Bugfix: false validation for missing triggers on sync incoming transitions #565
-- Bugfix: link from sgen to sct #533
 - Bugfix: DefaultNamingService doesn't create short name for statechart time event #479
 - Bugfix: Generated code does not compile for C and C++ #438, #439, #323
 - Bugfix: Reworked C code generator #235, #232, #193, #192, #191
 - Bugfix: False error on synchronization node if it is embedded in one of orthogonal regions #58
-- Feature: generation into project root #499
 - Feature: Add support for generating tracing callbacks (in C generator). #266
 
 
@@ -20,6 +18,8 @@ h3. Functional Improvements
 * Timer events pause when simulation pauses. "#415":../issues/415
 * Make generator base implementations independent from Eclipse file system. "#366":../issues/366 "#358":../issues/358
 * Highlight final state in simulation. "#284":../issues/284
+* Generators now support generating into project root. "#499":../issues/499
+
 
 h3. Usability Improvements
 
@@ -35,7 +35,7 @@ h3. Usability Improvements
 
 h3. Documentation and examples
 
-* New documentation for entry and exit nodes. "#73":../issues/73 
+* New documentation for entry and exit nodes. "#73":../issues/73 "#494":../issues/494 
 * New documentation for synchronization nodes. "#231":../issues/231 
 * Handling of C code generated 'sc_types.h'. "#257":../issues/257 
 * Further clarifications: "#155":../issues/155 "#318":../issues/318 "#528":../issues/528 
@@ -47,9 +47,9 @@ h3. Bug fixes
 * Fixed issue with precedences in guard expressions. "#355":../issues/355
 * Fixed issue with setting variable values during simulation. "#329":../issues/329
 * Fixed duplicate timer initialization. "#319":../issues/319
-* Different generator bug fixes. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 
 * Actions on entry transitions are executed. "#278":../issues/278  
 * Fixed issue with event inout in simulation. "#255":../issues/255
-* Fixed NPE when using content assist in seen. "#547":../issues/547
 * Fixed issue with use of valueof(). "#536":../issues/536
+* Different bug fixes for generators. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 
+* Different bug fixes regarding sgen model and editor. "#547":../issues/547 "#533":../issues/533
 
