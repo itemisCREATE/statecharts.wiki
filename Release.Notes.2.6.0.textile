@@ -1,5 +1,18 @@
 YAKINDU SCT release 2.6.0 contains the following extensions and bugfixes:
 
+M24:
+- Bugfix: false validation for missing triggers on sync incoming transitions #565
+- Bugfix: NPE when editing sgen #547
+- Bugfix: valueof() throws IllegalArgumentException #536
+- Bugfix: link from sgen to sct #533
+- Bugfix: DefaultNamingService doesn't create short name for statechart time event #479
+- Bugfix: Generated code does not compile for C and C++ #438, #439, #323
+- Bugfix: Reworked C code generator #235, #232, #193, #192, #191
+- Bugfix: False error on synchronization node if it is embedded in one of orthogonal regions #58
+- Feature: generation into project root #499
+- Feature: Add support for generating tracing callbacks (in C generator). #266
+
+
 h3. New features
 
 * The Java code generator now supports the generation of a thread-safe state machine implementation. "#207":../issues/207  
@@ -12,6 +25,8 @@ h3. Functional Improvements
 
 h3. Usability Improvements
 
+* Default workspace is now located in user.home. "#575":../issues/575
+* Examples can be created separately. "#560":../issues/560
 * Improved proposals (state specification, init values in var refs). "#579":../issues/579 "#501":../issues/501
 * Improved properties view. "#336":../issues/336
 * The new model wizard was optimized. "#338":../issues/338 "#423":../issues/423 
@@ -20,12 +35,13 @@ h3. Usability Improvements
 * Improved tool palette. "#327":../ussues/327
 * Improved zooming. "#304":../issues/304
 
-h3. Documentation
+h3. Documentation and examples
 
 * New documentation for entry and exit nodes. "#73":../issues/73 
 * New documentation for synchronization nodes. "#231":../issues/231 
 * Handling of C code generated 'sc_types.h'. "#257":../issues/257 
 * Further clarifications: "#155":../issues/155 "#318":../issues/318 "#528":../issues/528 
+* Traffic light example now includes a Java application that can be executed. 
 
 
 h3. Bug fixes
