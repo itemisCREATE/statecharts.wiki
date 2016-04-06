@@ -15,10 +15,15 @@ h3. Usability Improvements
 * The new generator model wizard was optimized. "#337":../issues/337
 * Improved creation of transitions. "#421":../ussues/421
 * Improved tool palette. "#327":../ussues/327
+* Improved zooming. "#304":../issues/304
+
+h3. Documentation
+
+* Clarifications: "#306":../issues/306
 
 h3. Bug fixes
 
 * Fixed issue with precedences in guard expressions. "#355":../issues/355
 * Fixed issue with setting variable values during simulation. "#329":../issues/329
 * Fixed duplicate timer initialization. "#319":../issues/319
-* Different generator bug fixes.  "#316":../issues/316 "#318":../issues/318 
+* Different generator bug fixes. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 
