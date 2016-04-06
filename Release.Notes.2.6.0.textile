@@ -15,15 +15,16 @@ h3. Usability Improvements
 * Improved properties view. "#336":../issues/336
 * The new model wizard was optimized. "#338":../issues/338 "#423":../issues/423 
 * The new generator model wizard was optimized. "#337":../issues/337
-* Improved creation of transitions. "#421":../issues/421 "#290":../issues/290 
+* Improved creation of transitions. "#421":../issues/421 "#290":../issues/290 "#137":../issues/137 
 * Improved tool palette. "#327":../ussues/327
 * Improved zooming. "#304":../issues/304
 
 h3. Documentation
 
+* New documentation for entry and exit nodes. "#73":../issues/73 
 * New documentation for synchronization nodes. "#231":../issues/231 
 * Handling of C code generated 'sc_types.h'. "#257":../issues/257 
-* Further clarifications: "#306":../issues/306
+* Further clarifications: "#155":../issues/155 "#318":../issues/318 
 
 
 h3. Bug fixes
