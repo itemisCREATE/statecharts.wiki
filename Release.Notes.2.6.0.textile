@@ -14,7 +14,9 @@ h3. Usability Improvements
 * The new model wizard was optimized. "#423":../issues/423 "#338":../issues/338
 * The new generator model wizard was optimized. "#337":../issues/337
 * Improved creation of transitions. "#421":../ussues/421
+* Improved tool palette. "#327":../ussues/327
 
 h3. Bug fixes
 
 * Fixed issue with precedences in guard expressions. "#355":../issues/355
+* Fixed issue with setting variable values during simulation. "#329":../issues/329
