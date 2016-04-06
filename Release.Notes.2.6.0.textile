@@ -12,6 +12,7 @@ h3. Functional Improvements
 
 h3. Usability Improvements
 
+* Improved proposals (state specification, init values in var refs). "#579":../issues/579 "#501":../issues/501
 * Improved properties view. "#336":../issues/336
 * The new model wizard was optimized. "#338":../issues/338 "#423":../issues/423 
 * The new generator model wizard was optimized. "#337":../issues/337
@@ -24,7 +25,7 @@ h3. Documentation
 * New documentation for entry and exit nodes. "#73":../issues/73 
 * New documentation for synchronization nodes. "#231":../issues/231 
 * Handling of C code generated 'sc_types.h'. "#257":../issues/257 
-* Further clarifications: "#155":../issues/155 "#318":../issues/318 
+* Further clarifications: "#155":../issues/155 "#318":../issues/318 "#528":../issues/528 
 
 
 h3. Bug fixes
