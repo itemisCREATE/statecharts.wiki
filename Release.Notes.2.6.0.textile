@@ -51,5 +51,5 @@ h3. Bug fixes
 * Actions on entry transitions are executed. "#278":../issues/278  
 * Fixed issue with event inout in simulation. "#255":../issues/255
 * Fixed issue with use of valueof(). "#536":../issues/536
-* Different bug fixes for generators. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 
+* Different bug fixes for generators. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 "#323":../issues/323 
 * Different bug fixes regarding sgen model and editor. "#547":../issues/547 "#533":../issues/533
