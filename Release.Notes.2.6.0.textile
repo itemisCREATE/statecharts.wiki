@@ -5,6 +5,7 @@ h3. New features
 
 h3. Improvements
 
+* The new model wizard was optimized: "#423":#423
 
 h3. Bug fixes
 
