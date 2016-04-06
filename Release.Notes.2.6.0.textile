@@ -20,7 +20,9 @@ h3. Usability Improvements
 
 h3. Documentation
 
-* Clarifications: "#306":../issues/306
+* Handling of C code generated 'sc_types.h'. "#257":../issues/257 
+* Further clarifications: "#306":../issues/306
+
 
 h3. Bug fixes
 
@@ -28,3 +30,5 @@ h3. Bug fixes
 * Fixed issue with setting variable values during simulation. "#329":../issues/329
 * Fixed duplicate timer initialization. "#319":../issues/319
 * Different generator bug fixes. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 
+* Actions on entry transitions are executed. "#278":../issues/278  
+* Fixed issue with event inout in simulation. "#255":../issues/255
