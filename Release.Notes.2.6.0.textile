@@ -38,8 +38,9 @@ h3. Documentation and examples
 * New documentation for entry and exit nodes. "#73":../issues/73 "#494":../issues/494 
 * New documentation for synchronization nodes. "#231":../issues/231 
 * Handling of C code generated 'sc_types.h'. "#257":../issues/257 
-* Further clarifications: "#155":../issues/155 "#318":../issues/318 "#528":../issues/528 
+* More documentation on simulation view. "#334":../issues/334 
 * Traffic light example now includes a Java application that can be executed. 
+* Different improvements and clarifications in documentation. "#155":../issues/155 "#318":../issues/318 "#424":../issues/424 "#490":../issues/490 "#491":../issues/491 "#492":../issues/492 "#528":../issues/528
 
 
 h3. Bug fixes
@@ -52,4 +53,3 @@ h3. Bug fixes
 * Fixed issue with use of valueof(). "#536":../issues/536
 * Different bug fixes for generators. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 
 * Different bug fixes regarding sgen model and editor. "#547":../issues/547 "#533":../issues/533
-
