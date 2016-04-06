@@ -20,6 +20,7 @@ h3. Usability Improvements
 
 h3. Documentation
 
+* New documentation for synchronization nodes. "#231":../issues/231 
 * Handling of C code generated 'sc_types.h'. "#257":../issues/257 
 * Further clarifications: "#306":../issues/306
 
