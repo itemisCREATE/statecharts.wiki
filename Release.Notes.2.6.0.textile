@@ -10,6 +10,7 @@ h3. Fubnctional Improvements
 
 h3. Usability Improvements
 
+* Improved properties view. "#336":../issues/336
 * The new model wizard was optimized. "#423":../issues/423 "#338":../issues/338
 * The new generator model wizard was optimized. "#337":../issues/337
 * Improved creation of transitions. "#421":../ussues/421
