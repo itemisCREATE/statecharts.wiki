@@ -2,8 +2,6 @@ YAKINDU SCT release 2.6.0 contains the following extensions and bugfixes:
 
 M24:
 - Bugfix: false validation for missing triggers on sync incoming transitions #565
-- Bugfix: NPE when editing sgen #547
-- Bugfix: valueof() throws IllegalArgumentException #536
 - Bugfix: link from sgen to sct #533
 - Bugfix: DefaultNamingService doesn't create short name for statechart time event #479
 - Bugfix: Generated code does not compile for C and C++ #438, #439, #323
@@ -52,3 +50,6 @@ h3. Bug fixes
 * Different generator bug fixes. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 
 * Actions on entry transitions are executed. "#278":../issues/278  
 * Fixed issue with event inout in simulation. "#255":../issues/255
+* Fixed NPE when using content assist in seen. "#547":../issues/547
+* Fixed issue with use of valueof(). "#536":../issues/536
+
