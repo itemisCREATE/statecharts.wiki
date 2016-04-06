@@ -5,7 +5,8 @@ h3. New features
 
 h3. Fubnctional Improvements
 
-* Timer events pause when simulation pauses.
+* Timer events pause when simulation pauses. "#415":../issues/415
+* Make generator base implementations independent from Eclipse file system. "#366":../issues/366 "#358":../issues/358
 
 h3. Usability Improvements
 
