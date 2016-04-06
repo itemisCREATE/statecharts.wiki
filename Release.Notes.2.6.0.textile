@@ -3,9 +3,13 @@ YAKINDU SCT release 2.6.0 contains the following extensions and bugfixes:
 h3. New features
 
 
-h3. Improvements
+h3. Fubnctional Improvements
+
+* Timer events pause when simulation pauses.
+
+h3. Usability Improvements
 
 * The new model wizard was optimized: "#423":../issues/423
+* Improved creation of transitions: "#421":../ussues/421
 
 h3. Bug fixes
-
