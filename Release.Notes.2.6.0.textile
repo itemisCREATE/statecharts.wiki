@@ -1,11 +1,5 @@
 YAKINDU SCT release 2.6.0 contains the following extensions and bugfixes:
 
-M24:
-- Bugfix: false validation for missing triggers on sync incoming transitions #565
-- Bugfix: DefaultNamingService doesn't create short name for statechart time event #479
-- Bugfix: Generated code does not compile for C and C++ #438, #439, #323
-- Bugfix: Reworked C code generator #235, #232, #193, #192, #191
-- Bugfix: False error on synchronization node if it is embedded in one of orthogonal regions #58
 
 
 h3. New features
@@ -19,6 +13,7 @@ h3. Functional Improvements
 * Make generator base implementations independent from Eclipse file system. "#366":../issues/366 "#358":../issues/358
 * Highlight final state in simulation. "#284":../issues/284
 * Generators now support generating into project root. "#499":../issues/499
+* Improved C code generator regarding element naming and configuration "#191":../issues/191 "#192":../issues/192 "#193":../issues/193 "#232":../issues/232 "#235":../issues/235
 
 
 h3. Usability Improvements
@@ -53,5 +48,8 @@ h3. Bug fixes
 * Actions on entry transitions are executed. "#278":../issues/278  
 * Fixed issue with event inout in simulation. "#255":../issues/255
 * Fixed issue with use of valueof(). "#536":../issues/536
-* Different bug fixes for generators. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 "#323":../issues/323 
+* Fixed validation issues regarding transitions without trigger. "#58":../issues/58 "#565":../issues/565
+* Fixed issue with short name generation. "#479":../issues/479
+* Different bug fixes for generators. "#308":../issues/308 "#316":../issues/316 "#318":../issues/318 "#323":../issues/323 "#438":../issues/438 "#439":../issues/439 
 * Different bug fixes regarding sgen model and editor. "#547":../issues/547 "#533":../issues/533
+
