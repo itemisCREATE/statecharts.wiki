@@ -6,11 +6,11 @@ M24:
 - Bugfix: Generated code does not compile for C and C++ #438, #439, #323
 - Bugfix: Reworked C code generator #235, #232, #193, #192, #191
 - Bugfix: False error on synchronization node if it is embedded in one of orthogonal regions #58
-- Feature: Add support for generating tracing callbacks (in C generator). #266
 
 
 h3. New features
 
+* The C code generator supports generating tracing callbacks. "#266":../issues/266
 * The Java code generator now supports the generation of a thread-safe state machine implementation. "#207":../issues/207  
 
 h3. Functional Improvements
@@ -39,14 +39,16 @@ h3. Documentation and examples
 * New documentation for synchronization nodes. "#231":../issues/231 
 * Handling of C code generated 'sc_types.h'. "#257":../issues/257 
 * More documentation on simulation view. "#334":../issues/334 
+* Added documentation for model compare feature. "#314":../issues/314 
+* Documentation image export. "#288":../issues/288 
 * Traffic light example now includes a Java application that can be executed. 
-* Different improvements and clarifications in documentation. "#155":../issues/155 "#318":../issues/318 "#424":../issues/424 "#490":../issues/490 "#491":../issues/491 "#492":../issues/492 "#528":../issues/528
+* Different improvements and clarifications in documentation. "#155":../issues/155 "#312":../issues/312 "#318":../issues/318 "#424":../issues/424 "#490":../issues/490 "#491":../issues/491 "#492":../issues/492 "#528":../issues/528
 
 
 h3. Bug fixes
 
 * Fixed issue with precedences in guard expressions. "#355":../issues/355
-* Fixed issue with setting variable values during simulation. "#329":../issues/329
+* Fixed issue with setting variable values during simulation. "#329":../issues/329 "#287":../issues/287
 * Fixed duplicate timer initialization. "#319":../issues/319
 * Actions on entry transitions are executed. "#278":../issues/278  
 * Fixed issue with event inout in simulation. "#255":../issues/255
